@@ -17,11 +17,7 @@ In addition to the above benefits, this new version of EME provides advantages o
 ## **EME 5.0 Technology Details:**
 
 **EME Installation Prerequisites**
-* Microsoft .NET Framework 3.5
-* ArcGIS 10.2 (or higher) - for ArcCatalog integration
 
 **EME Technology Stack**
 
-* Microsoft Visual Studio 2010 (VB.NET)
-* Microsoft .NET framework 3.5
-* ArcCatalog 10.2 (or higher)
+
