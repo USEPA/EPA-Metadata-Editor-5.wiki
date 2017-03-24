@@ -25,16 +25,16 @@ For use when a metadata record has already been upgraded from FGDC CSDGM to ArcG
 This tool should be used to upgrade all legacy FGDC CSDGM records to ArcGIS format.  This tool will help align records with the EPA Metadata Technical Specification, ensure that embedded UUIDs are recognized and legacy elements are removed.
 ### _Export ArcGIS Metadata to ISO_
 This tool streamlines exporting ArcGIS metadata to compliant ISO 19115. It is equivalent to using the Export Metadata tool with ArcGIS2ISO19139 as the translator.
-###_ Merge a selected metadata record with a saved template_
+### _Merge a selected metadata record with a saved template_
 This tool merges a selected metadata record with elements from a saved template record. Elements from the template record will overwrite their equivalents in the selected record, but by design it will exclude those elements which must be unique in every metadata record, such as title, abstract, unique identifier, etc, replacing only those elements that are common across many records. Still, caution is urged when using this tool.
 ### _Save record as metadata template_
 This tool saves a metadata record as a reusable template by excluding those elements which must be unique in every metadata record, such as title, abstract, unique identifier, etc, leaving those elements that are common across many records.
 
 ## Synchronization and EME 3.x
 All of the editing capabilities of EME 5.0 will work if EME 3.x is still installed, but Esri's metadata synchronization functionality (which allows many metadata parameters such as spatial reference, extent, and attributes to be automatically derived from dataset properties) will not work. We are working on a cleanup tool for this, but if you wish to perform a manual cleanup, uninstall EME 3.x and then edit the registry to remove the following two keys:
-[HKEY_CURRENT_USER\Software\ESRI\Desktop10.4\Metadata\Synchronizers]
+```[HKEY_CURRENT_USER\Software\ESRI\Desktop10.4\Metadata\Synchronizers]
 "{671D8157-A8DC-49AB-B9F6-AAC239825110}"=dword:00000001
-"{DA3DAD56-FABE-49F5-86AA-EFB146575A8E}"=dword:00000001
+"{DA3DAD56-FABE-49F5-86AA-EFB146575A8E}"=dword:00000001```
 If synchronization is not a key part of your metadata workflow, you may leave EME 3.x installed.
  
 ## Upgrading Legacy Documents
