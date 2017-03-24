@@ -32,9 +32,13 @@ This tool saves a metadata record as a reusable template by excluding those elem
 
 ## Synchronization and EME 3.x
 All of the editing capabilities of EME 5.0 will work if EME 3.x is still installed, but Esri's metadata synchronization functionality (which allows many metadata parameters such as spatial reference, extent, and attributes to be automatically derived from dataset properties) will not work. We are working on a cleanup tool for this, but if you wish to perform a manual cleanup, uninstall EME 3.x and then edit the registry to remove the following two keys:
-```[HKEY_CURRENT_USER\Software\ESRI\Desktop10.4\Metadata\Synchronizers]
-"{671D8157-A8DC-49AB-B9F6-AAC239825110}"=dword:00000001
-"{DA3DAD56-FABE-49F5-86AA-EFB146575A8E}"=dword:00000001```
+
+`[HKEY_CURRENT_USER\Software\ESRI\Desktop10.4\Metadata\Synchronizers]`
+
+`"{671D8157-A8DC-49AB-B9F6-AAC239825110}"=dword:00000001`
+
+`"{DA3DAD56-FABE-49F5-86AA-EFB146575A8E}"=dword:00000001`
+
 If synchronization is not a key part of your metadata workflow, you may leave EME 3.x installed.
  
 ## Upgrading Legacy Documents
