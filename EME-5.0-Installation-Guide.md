@@ -3,8 +3,10 @@
 ## Install Files
 Download the installation file appropriate for your environment here:
  https://github.com/USEPA/EPA-Metadata-Editor-5/releases.
+
 If you previously had a copy of EME 5.0 installed, please use the control panel to uninstall it first. We are still working on including a utility that will upgrade/overwrite previous versions. It is not necessary to uninstall versions of the EME prior to 5.0.
-Install Security Notices: Your security and firewall software may filter or flag this extension during install process. While EPA knows certifies this package comes from a trusted source, it was deemed judicious to conduct additional testing. This install package was scanned for risks using Symantec™ Endpoint Protection software on January 13, 2017. No risks were identified.  
+
+*Install Security Notices:* Your security and firewall software may filter or flag this extension during install process. While EPA knows certifies this package comes from a trusted source, it was deemed judicious to conduct additional testing. This install package was scanned for risks using Symantec™ Endpoint Protection software on January 13, 2017. No risks were identified.  
 
 ## Installed Components
 Once installed you will find the "EPA Metadata Specification NAP ISO 19115 2003" in ArcCatalog Options >> Metadata. Selecting this stylesheet will enable the EME functionality in the normal ArcCatalog metadata editing interface. While you're in this dialog, please also uncheck the box next to "Show metadata upgrade prompt". We recommend not using Esri's default Upgrade tool and have provided an improved alternative described below.
