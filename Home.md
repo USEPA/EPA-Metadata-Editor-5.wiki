@@ -14,10 +14,5 @@ In addition to the above benefits, this new version of EME provides advantages o
 *  Consolidation of records: Only one metadata record required for all distribution methods (web service, data download)
 *  Real-time validation of metadata field entries.
 
-## **EME 5.0 Technology Details:**
-
-**EME Installation Prerequisites**
-
-**EME Technology Stack**
 
 
