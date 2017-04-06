@@ -15,7 +15,8 @@ A shortcut to the "EME Database Manager" is installed to your Programs Folder un
  
 ### The EPA Metadata Toolbox
 After a successful installation, this toolbox should appear in the My Toolboxes folder in the ArcCatalog Catalog Tree:
-![EPA Metadata Toolbox](https://edg.epa.gov/data/Public/OEI/EMEv5Files/EPAMetadataToolbox.png) 
+
+![epametadatatoolbox](https://cloud.githubusercontent.com/assets/5192557/24773548/a8fdbcf6-1ae3-11e7-8423-1dbb4e6a9bb0.png)
 
 It won’t appear automatically in the “ArcToolbox” pane, although you can add it to that pane if you prefer. Simply right-click in that pane and choose “Add Toolbox”. This toolbox has 5 tools:
 * **EPA Cleanup ArcGIS Record** - For use when a metadata record has already been upgraded from FGDC CSDGM to ArcGIS format (deliberately or inadvertently) using the default Esri Upgrade Metadata tool. This tool will help better align such a record with the EPA Metadata Technical Specification.
