@@ -59,4 +59,6 @@ The EDG should be able to handle ArcGIS Metadata documents just like FGDC CSDGM 
  
 ## ArcGIS Metadata and the EPA GeoPlatform
 You should be able to successfully import an ArcGIS Metadata document into an EPA GeoPlatform content item, although we are still working on best practices and some validation inconsistencies.  Please let us know if you encounter problems or have questions.  Go to Item Details-->Metadata. Click the dropdown and select Edit. Now select 'OPEN' to upload your existing metadata. You will see a check box that says 'Populate metadata with item details' -- this means that the metadata document will be overwritten with the description and other elements from the GeoPlatform content item, which is probably not what you want. It's best to review the description/abstract in both the metadata document and content item and ensure they match before performing the import.
+
+
 __
