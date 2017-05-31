@@ -1,5 +1,10 @@
 # Installing EME 5.0
 
+## EME Installation Prerequisites:
+
+* ArcGIS Desktop 10.3 (or higher)
+* EME is a customization of ArcCatalog, which is a part of the ArcGIS Desktop Suite.  
+
 ## Install Files
 Download the installation file appropriate for your environment here:
  https://github.com/USEPA/EPA-Metadata-Editor-5/releases.
