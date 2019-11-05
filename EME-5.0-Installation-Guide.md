@@ -13,6 +13,8 @@ If you previously had a copy of EME 5.0 installed, please use the control panel 
 
 *Install Security Notices:* Your security and firewall software may filter or flag this extension during install process. While EPA knows certifies this package comes from a trusted source, it was deemed judicious to conduct additional testing. This install package was scanned for risks using Symantec™ Endpoint Protection software on January 13, 2017. No risks were identified.  
 
+If you receive a message saying "Windows Defender SmartScreen prevented an unrecognized app from starting. Running this app might put your PC at risk", try right-clicking on the installer package and viewing the file properties. At the bottom of the properties dialog there is often a security message saying "This file came from another computer and might be blocked to help protect this computer." Next to this message is a checkbox that says "Unblock". If you check the box you should be able to run the installer.
+
 ## Installed Components
 Once installed you will find the "EPA Metadata Specification NAP ISO 19115 2003" in ArcCatalog Options >> Metadata. Selecting this stylesheet will enable the EME functionality in the normal ArcCatalog metadata editing interface. While you're in this dialog, please also uncheck the box next to "Show metadata upgrade prompt". We recommend not using Esri's default Upgrade tool and have provided an improved alternative described below.
  
